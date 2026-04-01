@@ -1,0 +1,7 @@
+{
+  "name": "Smart Local Services Finder",
+  "description": "A comprehensive platform to find, book, and chat with local service providers like plumbers, electricians, and tutors, featuring AI-powered recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
